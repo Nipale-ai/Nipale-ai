@@ -63,17 +63,19 @@ Fixes and findings go back to the recipe authors as issues and pull requests.
 
 ## Repos
 
+- **Qwen4 recipes, with [Lasse](https://github.com/Maxrio9)** —
+  [Qwen4-Basalt-NVFP4](https://github.com/Maxrio9/Qwen4-Basalt-NVFP4) and
+  [Qwen4-TensorFold-FITQ](https://github.com/Maxrio9/Qwen4-TensorFold-FITQ): verified serving recipes and configs.
 - **[local-llm-field-reports](https://github.com/Nipale-ai/local-llm-field-reports)** —
   reports with raw data behind my measurements.
 - **[local-ai-10-apps](https://nipale-ai.github.io/local-ai-10-apps/)** —
   the same 10 app tasks for every local setup. The AI builds each app alone, an automatic checker clicks through it.
-- **[qwen-image-21-turbo-compare](https://nipale-ai.github.io/qwen-image-21-turbo-compare/)** —
-  Qwen-Image-2.1 Turbo vs base on one RTX 5090, with a slider.
-- One-prompt builds: [local-voxel-benchmark](https://github.com/Nipale-ai/local-voxel-benchmark) (three local LLMs on two DGX Sparks).
-  Other one-prompt builds: [opus-5-5-overnight-builds](https://github.com/Nipale-ai/opus-5-5-overnight-builds),
-  [blocks-openworld](https://github.com/Nipale-ai/blocks-openworld),
-  [fable-5-1-one-prompt-game](https://github.com/Nipale-ai/fable-5-1-one-prompt-game),
+- **[rts-arena](https://github.com/Nipale-ai/rts-arena)** —
+  a real-time strategy game played by local LLMs, with deterministic replays.
+- One-prompt builds: [local-voxel-benchmark](https://github.com/Nipale-ai/local-voxel-benchmark) (three local LLMs on two DGX Sparks),
   [glm-5-3-one-prompt-game](https://github.com/Nipale-ai/glm-5-3-one-prompt-game).
+  Other one-prompt builds: [opus-5-5-overnight-builds](https://github.com/Nipale-ai/opus-5-5-overnight-builds),
+  [blocks-openworld](https://github.com/Nipale-ai/blocks-openworld).
 
 ## Transparency
 

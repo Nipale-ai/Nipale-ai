@@ -7,6 +7,12 @@ Hardware: four NVIDIA GB10 systems of the DGX Spark class (two ASUS Ascent GX10,
 one Lenovo ThinkStation PGX; 128 GB each), one Mac Studio M5 Ultra (256 GB), one RTX 5090 (32 GB)
 and two RTX 5060 Ti (16 GB each).
 
+## Aktor Lab
+
+Co-founder of [Aktor Lab](https://github.com/aktor-lab) with [Lasse](https://github.com/Maxrio9).
+Local AI recipes for every hardware class, from 16 GB to DGX Spark clusters. Every number with a receipt.
+On X: [@AktorLab](https://x.com/AktorLab).
+
 ## What I do
 
 Independent, reproducible measurements of public local-LLM recipes and models. Commands and results are public.
@@ -63,9 +69,9 @@ Fixes and findings go back to the recipe authors as issues and pull requests.
 
 ## Repos
 
-- **Qwen4 recipes, with [Lasse](https://github.com/Maxrio9)** —
-  [Qwen4-Basalt-NVFP4](https://github.com/Maxrio9/Qwen4-Basalt-NVFP4) and
-  [Qwen4-TensorFold-FITQ](https://github.com/Maxrio9/Qwen4-TensorFold-FITQ): verified serving recipes and configs.
+- **Qwen4 recipes at [Aktor Lab](https://github.com/aktor-lab), with [Lasse](https://github.com/Maxrio9)** —
+  [Qwen4-Basalt-NVFP4](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) and
+  [Qwen4-TensorFold-FITQ](https://github.com/aktor-lab/Qwen4-TensorFold-FITQ): verified serving recipes and configs.
 - **[local-llm-field-reports](https://github.com/Nipale-ai/local-llm-field-reports)** —
   reports with raw data behind my measurements.
 - **[local-ai-10-apps](https://nipale-ai.github.io/local-ai-10-apps/)** —
@@ -86,6 +92,6 @@ commands; their raw logs are not published.
 
 ## Elsewhere
 
-X: [@niklaslenz_ai](https://x.com/niklaslenz_ai)
+X: [@niklaslenz_ai](https://x.com/niklaslenz_ai) · Aktor Lab: [@AktorLab](https://x.com/AktorLab)
 
 <!-- Upstream status checked live on 2026-11-26 (gh api). Update the status words when you change this file. -->
